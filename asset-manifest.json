@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/anslation-todo-app/static/css/main.92c8d4eb.css",
+    "main.js": "/anslation-todo-app/static/js/main.d02d6b56.js",
+    "index.html": "/anslation-todo-app/index.html",
+    "main.92c8d4eb.css.map": "/anslation-todo-app/static/css/main.92c8d4eb.css.map",
+    "main.d02d6b56.js.map": "/anslation-todo-app/static/js/main.d02d6b56.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.92c8d4eb.css",
+    "static/js/main.d02d6b56.js"
+  ]
+}
